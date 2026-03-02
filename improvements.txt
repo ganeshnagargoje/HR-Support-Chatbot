@@ -1,0 +1,10 @@
+1. Add memory - conversational - Completed
+2. Prompt Optimization to answer generic queries which are not necessarily present in policies - Completed
+3. Probe further - Prompt Optimization -> Agentic - Completed
+4. Explainability - Cite me the source (policy, page, chunk_text, confidence_score) - Completed
+5. Observability - Latency, No of tokens(Chunk_size, top k) - Completed
+6. Add Guardrails - Rule based + LLM Based (At the time of query)  - Completed
+7. Consistent Output format - Prompt Optimization (add output format constraint) - Completed
+8. Add Cache - Previously answered query should not consume tokens and should not take time
+9. Filtering using metadata - Add metadata at the time of ingestion and at the time query you will have to mention the user access control. - Completed
+10. Minimial streamlit UI - Completed
